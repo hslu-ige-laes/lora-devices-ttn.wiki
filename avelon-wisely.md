@@ -5,7 +5,9 @@
 
 
 # Description
-- Indoor device with following sensors
+- Indoor device
+- Price ca. CHF 263.- (14.07.2020)
+- Sensors
   - <b>Temperature</b>, -10 ... +80 [°C], ± 0.1 °C between 20 ... 60 °C
   - <b>relative Humidity</b>, 0 ... 95[%rH], ± 1.5 %rH between 10...80 %rH
   - <b>CO<sub>2</sub></b>, 400 ... 5'000 [ppm], ± 30 ppm + 3 % of measurement value
