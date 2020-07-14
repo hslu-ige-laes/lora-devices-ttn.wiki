@@ -1,3 +1,5 @@
 Welcome to the lora-devices-ttn wiki!
 
-[[Category:Sensor]]
+[[Category:Interface]]
+
+[[:Category:Interface|Interface]]
