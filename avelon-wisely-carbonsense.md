@@ -2,7 +2,7 @@
 - Manufacturer: [Avelon](https://avelon.com/en/wisely/)
 - Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
 
-# Specifications
+## Specifications
 - Indoor device
 - Price ca. CHF 263.- (14.07.2020)
 - Sensors
@@ -16,11 +16,11 @@
 - Weight: 100 g
 
 
-# Downloads
+## Downloads
   - [Payload description from avelon.cloud help (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_02.pdf)
   - [Datasheet from avelon.com (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_03.pdf)
 
-# Ordering info
+## Ordering info
 - The sensor comes in four different "flavours"
   - <b>~~Swisscom LPN~~</b> (means that the data goes to the AVELON server via Swisscom low power network, monthly charges apply)
   - <b>~~The Things Network~~</b> (means that the data goes to the AVELON-server via ttn, no monthly charges)
@@ -28,11 +28,11 @@
   - <b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
-# Device Configuration
-## Create ttn Account
+## Device Configuration
+### Create ttn Account
 See [here](./README.md#create-ttn-account) if this has not yet been done.
 
-## Add an Application
+### Add an Application
 
 
 ```javascript
