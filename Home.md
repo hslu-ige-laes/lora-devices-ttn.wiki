@@ -1,5 +1,4 @@
 # LoRaWAN device integration into ttn
-## Introduction
 - Each device requires a specific code part to parse the sensor data information out of the whole message.
 - This function is called "payload decoder".
 - In most cases the manufacturer provides this information.
