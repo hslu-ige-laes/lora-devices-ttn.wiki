@@ -29,10 +29,11 @@
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
 ## Device Configuration
-### Create ttn Account
+### 1. Create ttn Account
 See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
 
-### Add an Application
+### 2. Add an Application
+
 
 
 ```javascript
