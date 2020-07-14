@@ -1,8 +1,6 @@
 <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_01.png" width="250" align="right"></img>
 - Manufacturer: [Avelon](https://avelon.com/en/wisely/)
 - Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
-- [Ordering Link](https://avelon.com/en/buy-wisesly/)
-
 
 # Description
 - Indoor device
@@ -18,18 +16,19 @@
 - Weight: 100 g
 
 
-# Documents
+# Downloads
   - [Payload description from avelon.cloud help (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_02.pdf)
   - [Datasheet from avelon.com (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_03.pdf)
 
-# Important notes
+# Ordering info
 - The sensor comes in four different "flavours"
   - <b>Swisscom LPN</b> (means that the data goes to the AVELON server via Swisscom low power network, monthly charges apply)
   - <b>The Things Network</b> (means that the data goes to the AVELON-server via ttn, no monthly charges)
   - <b>Building Automation</b> (integration in the Avelon automation system, license fees system)
   - <span style="color:lightgreen"><b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)</span>
+- [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
-# Installation and payload decoder
+# Configuration
 
 ## Create ttn Account
 See [here](./README.md#create-ttn-account) if this has not yet been done.
