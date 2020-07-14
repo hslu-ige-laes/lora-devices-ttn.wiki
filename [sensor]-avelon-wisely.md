@@ -107,8 +107,3 @@ function Decoder(bytes, port) {
 return decoded;
 }
 ```
-# See also
-[[Category:Temperature]]
-[[Category:Humidity]]
-[[Category:CO2]]
-[[Category:Indoor]]
