@@ -28,8 +28,7 @@
   - <b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
-# Configuration
-
+# Device Configuration
 ## Create ttn Account
 See [here](./README.md#create-ttn-account) if this has not yet been done.
 
