@@ -22,10 +22,10 @@
 
 # Ordering info
 - The sensor comes in four different "flavours"
-  - <b>Swisscom LPN</b> (means that the data goes to the AVELON server via Swisscom low power network, monthly charges apply)
-  - <b>The Things Network</b> (means that the data goes to the AVELON-server via ttn, no monthly charges)
-  - <b>Building Automation</b> (integration in the Avelon automation system, license fees system)
-  - <span style="color:lightgreen"><b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)</span>
+  - <b>~~Swisscom LPN~~</b> (means that the data goes to the AVELON server via Swisscom low power network, monthly charges apply)
+  - <b>~~The Things Network~~</b> (means that the data goes to the AVELON-server via ttn, no monthly charges)
+  - <b>~~Building Automation~~</b> (integration in the Avelon automation system, license fees system)
+  - <b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
 # Configuration
