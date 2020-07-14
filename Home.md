@@ -7,5 +7,5 @@
 ## Device Overview
 | Wiki-Page | Location| Sensor(s)| Image|
 | --- | --- | --- | --- |
-|[[avelon-wisely-carbonsense]]| indoor | Temperature, Humidity, CO<sub>2</sub>, Air pressure | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/img/avelon-wisely-carbonsense_01.png" width="50" align="center"></img>
+|[[avelon-wisely-carbonsense]]| indoor | Temperature, Humidity, CO<sub>2</sub>, Air pressure | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_01.png" width="50" align="center"></img>
 |
