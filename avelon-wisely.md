@@ -1,12 +1,10 @@
 <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/img/avelon-wisely-carbonsense_01.png" width="250" align="right"></img>
-
-# avelon-wisely-carbonsense
 - Manufacturer: [Avelon](https://avelon.com/en/wisely/)
 - Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
 
-## Description
+# Description
 - Indoor device with following sensors
   - <b>Temperature</b>, -10 ... +80 [°C], ± 0.1 °C between 20 ... 60 °C
   - <b>relative Humidity</b>, 0 ... 95[%rH], ± 1.5 %rH between 10...80 %rH
@@ -20,19 +18,19 @@
   - [Payload Description from avelon.cloud help (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/img/avelon-wisely-carbonsense_02.pdf)
   - [Datasheet from avelon.com (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/img/avelon-wisely-carbonsense_03.pdf)
 
-## Important notes
+# Important notes
 - The sensor comes in four different "flavours"
   - <b>Swisscom LPN</b> (means that the data goes to the AVELON server via Swisscom low power network, monthly charges apply)
   - <b>The Things Network</b> (means that the data goes to the AVELON-server via ttn, no monthly charges)
   - <b>Building Automation</b> (integration in the Avelon automation system, license fees system)
   - <span style="color:lightgreen"><b>Self-Managed</b> (that's what you wanna have!!! Data goes over the ttn network to the ttn server where you pick it up, no monthly charges or fees)</span>
 
-## Installation and payload decoder
+# Installation and payload decoder
 
-### Create ttn Account
+## Create ttn Account
 See [here](./README.md#create-ttn-account) if this has not yet been done.
 
-### Add an Application
+## Add an Application
 
 
 ```javascript
@@ -107,6 +105,7 @@ function Decoder(bytes, port) {
 return decoded;
 }
 ```
+
 [[Category:Temperature]]
 [[Category:Humidity]]
 [[Category:CO2]]
