@@ -15,8 +15,7 @@
 - Size: 80 × 80 × 27 mm
 - Weight: 100 g
 
-
-## Downloads
+## Documents
   - [Payload description from avelon.cloud help (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_02.pdf)
   - [Datasheet from avelon.com (2020-07-14)](https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_03.pdf)
 
@@ -34,10 +33,19 @@ See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-acco
 
 ### 2. Add an Application
 To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
-1. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
+1. Log in and open the [Console](https://console.thethingsnetwork.org/).
+2. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
    - For Application ID, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
    - For Application Description, enter anything you like.
-   - Leave the checkbox enabled to automatically register the application to your default region.
+
+<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_04.png" width="900" align="left"></img><br>
+
+3. Click Add Application to finish.
+
+You will be redirected to the newly added Application page where you can find the generated App EUI and Access Keys.
+
+### 3. Device Registration
+
 
 
 ```javascript
