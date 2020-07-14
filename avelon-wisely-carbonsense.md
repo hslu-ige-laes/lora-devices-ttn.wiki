@@ -1,6 +1,6 @@
 <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_01.png" width="250" align="right"></img>
-- Manufacturer: [Avelon](https://avelon.com/en/wisely/)
-- Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
+Manufacturer: [Avelon](https://avelon.com/en/wisely/)
+Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
 
 # Description
 - Indoor device
