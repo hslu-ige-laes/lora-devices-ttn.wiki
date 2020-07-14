@@ -1,1 +1,0 @@
-[Search](https://github.com/hslu-ige-laes/lora-devices-ttn/search?q=Help&type=Wikis)
