@@ -2,7 +2,7 @@
 - Manufacturer: [Avelon](https://avelon.com/en/wisely/)
 - Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
 
-# Description
+# Specifications
 - Indoor device
 - Price ca. CHF 263.- (14.07.2020)
 - Sensors
