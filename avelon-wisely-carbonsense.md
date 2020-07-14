@@ -30,7 +30,7 @@
 
 ## Device Configuration
 ### Create ttn Account
-See [wiki](#create-ttn-account) if this has not yet been done.
+See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
 
 ### Add an Application
 
