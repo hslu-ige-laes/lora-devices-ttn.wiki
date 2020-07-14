@@ -30,7 +30,7 @@
 
 ## Device Configuration
 ### Create ttn Account
-See [here](./README.md#create-ttn-account) if this has not yet been done.
+See [[home|#create-ttn-account]] if this has not yet been done.
 
 ### Add an Application
 
