@@ -1,6 +1,6 @@
 <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_01.png" width="250" align="right"></img>
-- Manufacturer: [Avelon](https://avelon.com/en/wisely/)
-- Product: [Wisely Carbon Sense ](https://avelon.com/en/wisely/)
+- Manufacturer: <a href="https://avelon.com/" target="_blank">Avelon</a>
+- Product: <a href="https://avelon.com/en/wisely/" target="_blank">Wisely Carbon Sense</a>
 
 ## Specifications
 - Indoor device
@@ -33,7 +33,11 @@
 See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
 
 ### 2. Add an Application
-
+To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
+1. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
+   - For Application ID, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
+   - For Application Description, enter anything you like.
+   - Leave the checkbox enabled to automatically register the application to your default region.
 
 
 ```javascript
