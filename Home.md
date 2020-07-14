@@ -5,6 +5,6 @@
 - Nevertheless we share in this repository experiences and the installation procedure including the payload decoder code for the devices we're working with.
 
 ## Device Overview
-| Wiki-Page | Location| Sensor(s)|
-| --- | --- | --- |
-|[[avelon-wisely-carbonsense]]| indoor | Temperature, Humidity, CO<sub>2</sub>, Air pressure |
+| Wiki-Page | Location| Sensor(s)| Pic |
+| --- | --- | --- | --- |
+|[[avelon-wisely-carbonsense]]| indoor | Temperature, Humidity, CO<sub>2</sub>, Air pressure | tbd |
