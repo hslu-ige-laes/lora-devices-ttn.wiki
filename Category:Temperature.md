@@ -1,3 +1,3 @@
-# Sensor Overview
+# Temperature Sensor Overview
 
 [[Category:Sensor]]
