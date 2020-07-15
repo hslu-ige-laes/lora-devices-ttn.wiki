@@ -29,7 +29,7 @@
 
 ## Device Configuration
 ### 1. Create ttn Account
-> See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
+> if you have not yet created an account make these [steps to create one](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account).
 
 ### 2. Add an Application
 > To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
