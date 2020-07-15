@@ -2,7 +2,7 @@
 - Manufacturer: <a href="http://www.nke-watteco.com/" target="_blank">nke WATTECO</a>
 - Product: <a href="http://www.nke-watteco.com/product/flasho/" target="_blank">Flash'O</a>
 
-Sensor detects the flash LED from pulse meters: e.g. water, gas, electricity, energy.
+The Flash'O detects the impulses of flashin LED's from pulse meters: e.g. water, gas, electricity or energy meters.
 
 ## Specifications
 - [IP55](https://en.wikipedia.org/wiki/IP_Code) device
