@@ -179,11 +179,19 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
   "temp": 26.63
 }
 ```
+> aqual (Air Quality)<br>
+> batSta (battery status)<br>
+> batVal (battery value)<br>
+> hum (Humidity)<br>
+> press (air pressure)<br>
+> temp (Temperature)<br>
 
 5. Press `save payload functions`
 
 > Now you should be able to see the decoded data of your sensor in the tab `Data`.<br>
-> Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
+> Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).<br>
+> The Wisely sends a telegram once an hour with four 15 minutes measurements.<br>
+> To keep the amount of data small the payload decoder takes these four measurements and saves the mean value with the timestamp of the last measurement.
 
 ### 6. Add Storage
 > Normally incoming data in the network only gets forwarded to the end user applications and does not get saved.<br>
