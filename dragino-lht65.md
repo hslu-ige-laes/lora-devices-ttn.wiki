@@ -2,7 +2,7 @@
 - Manufacturer: <a href="https://www.dragino.com/" target="_blank">Dragino</a>
 - Product: <a href="https://www.dragino.com/products/lora-lorawan-end-node/item/151-lht65.html" target="_blank">LHT65</a>
 
-The LHT65 includes a built-in SHT20 temperature/humidity sensor and a jack to connect an external sensor e.g. a temperature Sensor.
+The LHT65 includes a built-in SHT20 temperature/humidity sensor and a jack to connect an external sensor e.g. a temperature sensor.
 
 ## Specifications
 - indoor device (external sensor placement possible)
@@ -41,7 +41,8 @@ The LHT65 includes a built-in SHT20 temperature/humidity sensor and a jack to co
 3. From the top right `menu`, select `your name > Settings`. Then change the `default Handler` if the one currently selected is not where you’ll be deploying most of your devices.
 
 ### 2. Add an Application
-> To keep the payload decoder as simple as possible it is recommended to create an own application only for the dragino sensors.
+> To keep the payload decoder as simple as possible it is recommended to create an own application only for the dragino LHT65 sensors.<br>
+> You can add multiple sensor of the same type to the application.
 
 1. Log in and open the [Console > Application](https://console.thethingsnetwork.org/).
 2. In the console, click [(+) add application](https://console.thethingsnetwork.org/applications/add)
