@@ -28,8 +28,14 @@
 - [Ordering Link](https://avelon.com/en/buy-wisesly/)
 
 ## Device Configuration
-### 1. Create ttn Account
-> if you have not yet created an account make these [steps to create one](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account).
+### 1. Create an Account
+> To register your device you’ll need a "The Things Network" account.<br>
+> If you don't have one already, please follow these steps:
+
+1. Go to [account.thethingsnetwork.org](https://account.thethingsnetwork.org/) and [click create an account](https://account.thethingsnetwork.org/register)
+   - You will receive an email to confirm your email address. You have 24 hours to do so.
+2. Select [Console](https://console.thethingsnetwork.org/) from the menue on top right
+3. From the top right `menu`, select `your name > Settings`. Then change the `default Handler` if the one currently selected is not where you’ll be deploying most of your devices.
 
 ### 2. Add an Application
 > To keep the payload decoder as simple as possible it is recommended to create an own application only for the avelon sensors.
