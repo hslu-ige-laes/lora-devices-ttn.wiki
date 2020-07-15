@@ -4,17 +4,7 @@
 - In most cases the manufacturer provides this information.
 - Nevertheless we share in this repository experiences and the installation procedure including the payload decoder code for the devices we're working with.
 
-## Create an Account
-> To register your device you’ll need a "The Things Network" account.<br>
-> If you don't have one already, please follow these steps:
-
-1. Go to [account.thethingsnetwork.org](https://account.thethingsnetwork.org/) and [click create an account](https://account.thethingsnetwork.org/register)
-   - You will receive an email to confirm your email address. You have 24 hours to do so.
-2. Select [Console](https://console.thethingsnetwork.org/) from the menue on top right
-3. From the top right `menu`, select `your name > Settings`. Then change the `default Handler` if the one currently selected is not where you’ll be deploying most of your devices.
-
-## Device configuration
-Choose a sensor:
+## Device Overview
 
 | Wiki-Page | Location| Sensor(s)| Image|
 | --- | --- | --- | --- |
