@@ -32,7 +32,8 @@ Sensor detects the flash LED from pulse meters: e.g. water, gas, electricity, en
 3. From the top right `menu`, select `your name > Settings`. Then change the `default Handler` if the one currently selected is not where you’ll be deploying most of your devices.
 
 ### 2. Add an Application
-> To keep the payload decoder as simple as possible it is recommended to create an own application only for the avelon sensors.
+> To keep the payload decoder as simple as possible it is recommended to create an own application only for the nke watteco sensors.<br>
+> You can add multiple sensor of different types to the application.
 
 1. Log in and open the [Console > Application](https://console.thethingsnetwork.org/).
 2. In the console, click [(+) add application](https://console.thethingsnetwork.org/applications/add)
