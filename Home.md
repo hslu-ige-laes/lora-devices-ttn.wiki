@@ -9,4 +9,4 @@
 | Wiki-Page | Location| Sensor(s)| Image|
 | --- | --- | --- | --- |
 |[[avelon-wisely-carbonsense]]| indoor | Temperature, Humidity, CO<sub>2</sub>, Air pressure | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_01.png" width="50" align="center"></img>|
-|[[nke-watteco-flash-o]]| indoor | LED Flash impulse counter | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o.png" width="50" align="center"></img>|
+|[[nke-watteco-flash-o]]| indoor | LED Flash impulse counter | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o_01.png" width="50" align="center"></img>|
