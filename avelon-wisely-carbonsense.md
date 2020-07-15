@@ -29,10 +29,10 @@
 
 ## Device Configuration
 ### 1. Create ttn Account
-See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
+> See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account) if this has not yet been done.
 
 ### 2. Add an Application
-To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
+> To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
 
 1. Log in and open the [Console](https://console.thethingsnetwork.org/).
 2. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
@@ -43,10 +43,10 @@ To keep the payload decoder as simple as possible it is recommended to create an
 
 3. Click `Add Application` to finish.
 
-You will be redirected to the newly added Application page.
+> You will be redirected to the newly added Application page.
 
 ### 3. Handler Change
-The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to first detach the device from the avelon cloud.
+> The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to first detach the device from the avelon cloud.
 
 1. Scan the `QR-Code` with e.g. a Mobile Phone
 2. Click on the round `information (i) symbol` top right aside the sensor name
@@ -64,8 +64,8 @@ The Wisely sensors are per default configured for the Avelon Cloud, even if orde
 13. Now we have to `reset the device manually` approximately 1-2 minutes after closing the previous dialog by pressing the small button on the back of the device. `5 seconds -> Off` , `2 seconds -> On`
 
 ### 4. Device Registration
-Before a device can communicate via "The Things Network" we need to register it with an application.
-The Avelon Wisely sensors use the so called "Over The Air Activation" (OTAA) and for a secure communication we will need to register the beforehand copied keys.
+> Before a device can communicate via "The Things Network" we need to register it with an application.<br>
+> The Avelon Wisely sensors use the so called "Over The Air Activation" (OTAA) and for a secure communication we will need to register the beforehand copied keys.
 
 1. [Log in](https://console.thethingsnetwork.org/applications) and `open the application` to which you wish to add a device
 2. Under `Settings > EUIs`  click `add EUI`
@@ -81,7 +81,8 @@ The Avelon Wisely sensors use the so called "Over The Air Activation" (OTAA) and
    - if not, please wait several hours and check again. The change of the handler can take a long time...
 
 ### 5. Device Configuration
-Now you can see the incoming telegrams in the tab Data, but their content, the payload, is cryptic...! Now we need to tell the "The Things Network" where to find e.g. the temperature in these cryptic numbers. We can do that with confiuring a "Payload Decoder Function".
+> Now you can see the incoming telegrams in the tab Data, but their content, the payload, is cryptic...!<br>
+> We need to tell the "The Things Network" where to find e.g. the temperature in these cryptic numbers. We can do that with configuring a "Payload Decoder Function".
 
 1. [Log in](https://console.thethingsnetwork.org/applications) and open the `application`
 2. Select the tab `Payload Formats > decoder` and copy/paste the following code:
@@ -175,4 +176,4 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 
 5. Press `save payload functions`
 
-> Now you should be able to see your own data in the tab `Data`. To trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
+> Now you should be able to see your own data in the tab `Data`. Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
