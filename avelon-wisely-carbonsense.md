@@ -182,7 +182,7 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 
 5. Press `save payload functions`
 
-> Now you should be able to see your own data in the tab `Data`.<br>
+> Now you should be able to see the decoded data of your sensor in the tab `Data`.<br>
 > Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
 
 ### 6. Add Storage
@@ -194,4 +194,4 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 3. Select `Data Storage` and press `Add integration`
 
 > Now we're done with the configuration.<br>
-> Technically we should be able now to fetch the data.
+> Technically we should be able now to fetch the data via an API.
