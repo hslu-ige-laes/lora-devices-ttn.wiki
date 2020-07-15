@@ -157,7 +157,7 @@ function Decoder(bytes, port) {
 return decoded;
 }
 ```
-3. Paste the following test payload into the field `Payload` and press `Test`
+3. Copy/Paste the following test payload into the field `Payload` and press `Test`
 ```
 FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A56027800
 ```
@@ -175,3 +175,4 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 
 5. Press `save payload functions`
 
+> Now you should be able to see your own data in the tab `Data`. To trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
