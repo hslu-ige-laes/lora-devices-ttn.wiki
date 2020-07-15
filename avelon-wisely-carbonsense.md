@@ -34,8 +34,8 @@
 ### 2. Add an Application
 > To keep the payload decoder as simple as possible it is recommended to create an own application only for the avelon sensors.
 
-1. Log in and open the [Console](https://console.thethingsnetwork.org/).
-2. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
+1. Log in and open the [Console > Application](https://console.thethingsnetwork.org/).
+2. In the console, click [(+) add application](https://console.thethingsnetwork.org/applications/add)
    - For `Application ID`, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
    - For `Application Description`, enter anything you like.
 
@@ -46,7 +46,7 @@
 > You will be redirected to the newly added Application page.
 
 ### 3. Handler Change
-> The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to first detach the device from the avelon cloud.
+> The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to detach the device from the avelon cloud.
 
 1. Scan the `QR-Code` with e.g. a Mobile Phone
 2. Click on the round `information (i) symbol` top right aside the sensor name
@@ -68,12 +68,12 @@
 > The Avelon Wisely sensors use the so called "Over The Air Activation" (OTAA) and for a secure communication we will need to register the beforehand copied keys.
 
 1. [Log in](https://console.thethingsnetwork.org/applications) and `open the application` to which you wish to add a device
-2. Under `Settings > EUIs`  click `add EUI`
+2. Under `Settings > EUIs`  click `(+) add EUI`
 3. Click the `pen symbol` and paste the before copied `Application EUI` from avelon.cloud and hit the button `Add EUI`
 4. Click `Devices > register device`
    - For `Device ID`, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
    - For `Device EUI` paste the copied "`Device EUI from avelon.cloud`
-   - For `App Key` press the pen icon and paste the `Application Key from avelon.cloud`
+   - For `App Key` press the `pen icon` and paste the `Application Key from avelon.cloud`
    - Select the correct `App EUI` which we entered in step 3
    - press the button `Register`
 5. Now we have to reset the device manually by pressing the small button on the back of the device. `5 seconds -> Off` , `2 seconds -> On`
@@ -82,7 +82,7 @@
 
 ### 5. Device Configuration
 > Now you can see the incoming telegrams in the tab Data, but their content, the payload, is cryptic...!<br>
-> We need to tell the "The Things Network" where to find e.g. the temperature in these cryptic numbers. We can do that with configuring a "Payload Decoder Function".
+> We need to tell the "The Things Network" where to find e.g. the temperature in these cryptic numbers and letters. We can do that with configuring a "Payload Decoder Function".
 
 1. [Log in](https://console.thethingsnetwork.org/applications) and open the `application`
 2. Select the tab `Payload Formats > decoder` and copy/paste the following code:
@@ -176,4 +176,16 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 
 5. Press `save payload functions`
 
-> Now you should be able to see your own data in the tab `Data`. Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
+> Now you should be able to see your own data in the tab `Data`.<br>
+> Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).
+
+### 6. Add Storage
+> Normally incoming data in the network only gets forwarded to the end user applications and does not get saved.<br>
+> "The Things Network" offers a seven day storage which is accessible through an API. To activate it, follow these steps.
+
+1. [Log in](https://console.thethingsnetwork.org/applications) and open the `application`
+2. Select the tab `Integrations > (+) add integration`
+3. Select `Data Storage` and press `Add integration`
+
+> Now we're done with the configuration.<br>
+> Technically we should be able now to fetch the data.
