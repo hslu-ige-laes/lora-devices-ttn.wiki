@@ -179,9 +179,9 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
   "temp": 26.63
 }
 ```
-> <b>aqual</b> -> Air Quality in [ppm])<br>
-> <b>batSta</b> -> battery status ["OK";"OK, external power supply";""Error, could not acquire the voltage"]<br>
-> <b>batVal</b> -> battery value [%])<br>
+> <b>aqual</b> -> Air Quality in [ppm]<br>
+> <b>batSta</b> -> battery status ["OK";"OK, external power supply";"Error, could not acquire the voltage"]<br>
+> <b>batVal</b> -> battery value [%]<br>
 > <b>hum</b> -> Humidity [%rH]<br>
 > <b>press</b> -> air pressure [hPa]<br>
 > <b>temp</b> -> Temperature [°C]<br>
@@ -189,7 +189,7 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 5. Press `save payload functions`
 
 > Now you should be able to see the decoded data of your sensor in the tab `Data`.<br>
-> Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).<br>
+> Trigger a new telegram by pressing the reset-button on the Wisely for a short time (<2 seconds).<br><br>
 > The Wisely sends a telegram once an hour with four 15 minutes measurements.<br>
 > To keep the amount of data small the payload decoder takes these four measurements and saves the mean value with the timestamp of the last measurement.
 
