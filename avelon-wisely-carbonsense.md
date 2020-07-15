@@ -203,5 +203,4 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
 2. Select the tab `Integrations > (+) add integration`
 3. Select `Data Storage` and press `Add integration`
 
-> Now we're done with the configuration.<br>
-> Technically we should be able now to fetch the data via an API.
+> Now we're done with the configuration :-)
