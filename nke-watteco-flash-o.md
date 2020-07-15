@@ -644,5 +644,4 @@ function Decoder(bytes, port) {
 2. Select the tab `Integrations > (+) add integration`
 3. Select `Data Storage` and press `Add integration`
 
-> Now we're done with the configuration.<br>
-> Technically we should be able now to fetch the data via an API.
+> Now we're done with the configuration :-)
