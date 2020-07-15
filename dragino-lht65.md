@@ -55,8 +55,10 @@ The LHT65 includes a built-in SHT20 temperature/humidity sensor and a jack to co
 > You will be redirected to the newly added Application page.
 
 ### 3. Handler device information
-> Each device is shipped with a sticker with the default keys on it.
-<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/dragino-lht65_04.png" width="700"></img><br>
+Each device is shipped with a sticker with the default keys on it:
+
+<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/dragino-lht65_04.png" width="400"></img><br>
+
 > For an OTAA (over the air activation) only the `DEV EUI`, `APP EUI` and `APP KEY` are required.
 
 ### 4. Device Registration
