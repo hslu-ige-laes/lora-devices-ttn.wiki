@@ -624,8 +624,8 @@ function Decoder(bytes, port) {
 > Trigger a new telegram by pressing the small button.<br><br>
 
 ### 6. Change measurement interval
-> The Flash'O sends per default a telegram once an day with the counter value.<br>
-> If you wanna change that you have to send a telegram to the device.<br>
+> The Flash'O sends per default a telegram once a day with the counter value.<br>
+> If you want to change that you have to send a telegram to the device. To do so follow the instructions below.<br>
 > There are two properties of the Flash'O, the min sending interval in seconds and the impuls count.<br>
 
 1. [Log in](https://console.thethingsnetwork.org/applications) and open the `application`
