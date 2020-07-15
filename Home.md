@@ -10,6 +10,6 @@
 |[[dragino-lht65]]| indoor with outdoor sensor | Temperature, Humidity (only internal)| <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/dragino-lht65_01.png" width="50" align="center"></img>|
 |[[nke-watteco-flash-o]]| indoor | LED Flash impulse counter | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o_01.png" width="50" align="center"></img>|
 
-## Installation and Configuration of sensors
+## Installation and Configuration
 - Choose a sensor in the overview above and click the Wiki-Page link.
-- The sensor page then includes specifications, data sheets and the step by step installation- and configuration procedure.
+- The opened sensor page then includes specifications, data sheets and step by step installation- and configuration procedures.
