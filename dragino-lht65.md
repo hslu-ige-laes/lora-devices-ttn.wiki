@@ -187,5 +187,4 @@ CC B7 0A 6C 03 9F 01 0A 85 7F FF
 2. Select the tab `Integrations > (+) add integration`
 3. Select `Data Storage` and press `Add integration`
 
-> Now we're done with the configuration.<br>
-> Technically we should be able now to fetch the data via an API.
+> Now we're done with the configuration :-)
