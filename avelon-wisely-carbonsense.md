@@ -33,57 +33,58 @@ See [here](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-acco
 
 ### 2. Add an Application
 To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
+
 1. Log in and open the [Console](https://console.thethingsnetwork.org/).
 2. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
-   - For Application ID, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
-   - For Application Description, enter anything you like.
+   - For `Application ID`, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
+   - For `Application Description`, enter anything you like.
 
 <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_04.png" width="700"></img><br>
 
-3. Click Add Application to finish.
+3. Click `Add Application` to finish.
 
 You will be redirected to the newly added Application page.
 
 ### 3. Handler Change
 The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to first detach the device from the avelon cloud.
 
-1. Scan the QR-Code with e.g. a Mobile Phone
-2. Click on the round information (i) symbol top right aside the sensor name
-3. Press "Register for free"
-4. Press "create new account"
-5. select "Private", fill in the fields and register
-6. Assign the device and skip the "select location" as well as "alerting"
+1. Scan the `QR-Code` with e.g. a Mobile Phone
+2. Click on the round `information (i) symbol` top right aside the sensor name
+3. Press `Register for free`
+4. Press `create new account`
+5. select `Private`, fill in the fields and register
+6. Assign the device and skip the `select location` as well as `alerting`
 7. Change to your computer and log in to [https://avelon.cloud/login](https://avelon.cloud/login)
-8. Click on your name top right, press "Devices"
-9. Your device should appear. Click on it to open the "Device Configuration"
-10. Click on the treee small circles top right (More) and choose "Configure LoraWAN Network Provider"
-11. Choose "Self-Managed" and hit OK
-12. Press the blue floppy disk symbol top right to save the configuration.
-12. Copy the "Device EUI", Application EUI" and "Application Key", we will need them later on.
-13. Now we have to reset the device manually approximately 1-2 minutes after closing the previous dialog by pressing the small button on the back of the device. 5 seconds -> Off , 2 seconds -> On
+8. Click `your name > Devices` on top right
+9. Your device should appear. Click on it to open the `Device Configuration`
+10. Click on the `three small circles top right (More)` and choose `Configure LoraWAN Network Provider`
+11. Choose `Self-Managed` and hit `OK`
+12. Press the `blue floppy disk symbol` top right to save the configuration.
+12. Copy the `Device EUI`, `Application EUI` and `Application Key`, we will need them later on.
+13. Now we have to `reset the device manually` approximately 1-2 minutes after closing the previous dialog by pressing the small button on the back of the device. `5 seconds -> Off` , `2 seconds -> On`
 
 ### 4. Device Registration
 Before a device can communicate via "The Things Network" we need to register it with an application.
 The Avelon Wisely sensors use the so called "Over The Air Activation" (OTAA) and for a secure communication we will need to register the beforehand copied keys.
 
-1. [Log in](https://console.thethingsnetwork.org/applications) and open the application to which you wish to add a device
-2. Under "Settings > EUIs"  click "add EUI"
-3. Click the pen symbol and paste the before copied "Application EUI" from avelon.cloud and hit the button "Add EUI"
-4. Under "Devices" click "register device"
-   - For Device ID, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
-   - For Device EUI paste the copied "Device EUI" from avelon.cloud
-   - For App Key press the pen icon and paste the "Application Key" from avelon.cloud
-   - Select the correct "App EUI" which we entered in step 3
-   - press the button "Register"
-5. Now we have to reset the device manually by pressing the small button on the back of the device. 5 seconds -> Off , 2 seconds -> On
-6. The device should log in and you should see a green circle as status in the tab "Device Overview".
+1. [Log in](https://console.thethingsnetwork.org/applications) and `open the application` to which you wish to add a device
+2. Under `Settings > EUIs`  click `add EUI`
+3. Click the `pen symbol` and paste the before copied `Application EUI` from avelon.cloud and hit the button `Add EUI`
+4. Click `Devices > register device`
+   - For `Device ID`, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
+   - For `Device EUI` paste the copied "`Device EUI from avelon.cloud`
+   - For `App Key` press the pen icon and paste the `Application Key from avelon.cloud`
+   - Select the correct `App EUI` which we entered in step 3
+   - press the button `Register`
+5. Now we have to reset the device manually by pressing the small button on the back of the device. `5 seconds -> Off` , `2 seconds -> On`
+6. The device should log in and you should see a green circle as `Status` in the tab `Device Overview`.
    - if not, please wait several hours and check again. The change of the handler can take a long time...
 
 ### 5. Device Configuration
 Now you can see the incoming telegrams in the tab Data, but their content, the payload, is cryptic...! Now we need to tell the "The Things Network" where to find e.g. the temperature in these cryptic numbers. We can do that with confiuring a "Payload Decoder Function".
 
-1. [Log in](https://console.thethingsnetwork.org/applications) and open the application
-2. Select the tab "Payload Formats" and copy/paste the following code:
+1. [Log in](https://console.thethingsnetwork.org/applications) and open the `application`
+2. Select the tab `Payload Formats > decoder` and copy/paste the following code:
 ```javascript
 function Decoder(bytes, port) {
 
@@ -156,3 +157,21 @@ function Decoder(bytes, port) {
 return decoded;
 }
 ```
+3. Paste the following test payload into the field `Payload` and press `Test`
+```
+FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A56027800
+```
+4. You should see the following result
+```json
+{
+  "aqual": 646.6666666666666,
+  "batSta": "OK",
+  "batVal": 100,
+  "hum": 43.17,
+  "press": 971.45,
+  "temp": 26.63
+}
+```
+
+5. Press `save payload functions`
+
