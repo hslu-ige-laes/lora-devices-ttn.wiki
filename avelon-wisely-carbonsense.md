@@ -42,23 +42,25 @@ To keep the payload decoder as simple as possible it is recommended to create an
 
 3. Click Add Application to finish.
 
-You will be redirected to the newly added Application page where you can find the generated App EUI and Access Keys.
+You will be redirected to the newly added Application page.
 
 ### 3. Handler Change
 The Wisely sensors are per default configured for the Avelon Cloud, even if ordered as "self-managed". Thats why we have to first detach the device from the avelon cloud.
 
-1. Scan the QR-Code with a Mobile Phone
-2. Click on the round information symbol top right aside the sensor name
+1. Scan the QR-Code with e.g. a Mobile Phone
+2. Click on the round information (i) symbol top right aside the sensor name
 3. Press "Register for free"
 4. Press "create new account"
 5. select "Private", fill in the fields and register
-6. Assign the device and skip the "select location" as well as alerting
-7. Login on a PC to [https://avelon.cloud/login](https://avelon.cloud/login)
-8. Click on your name top right and select the device
-9. Click on the treee small circles top right (More) and choose "Configure LoraWAN Network Provider"
-10. Choose "Self-Managed" and hit OK
-11. Copy the "Device EUI", Application EUI" and "Application Key", we will need them later on.
-12. Now we have to reset the device manually approximately 1-2 minutes after closing the previous dialog by pressing the small button on the back of the device. 5 seconds -> Off , 2 seconds -> On
+6. Assign the device and skip the "select location" as well as "alerting"
+7. Change to your computer and log in to [https://avelon.cloud/login](https://avelon.cloud/login)
+8. Click on your name top right, press "Devices"
+9. Your device should appear. Click on it to open the "Device Configuration"
+10. Click on the treee small circles top right (More) and choose "Configure LoraWAN Network Provider"
+11. Choose "Self-Managed" and hit OK
+12. Press the blue floppy disk symbol top right to save the configuration.
+12. Copy the "Device EUI", Application EUI" and "Application Key", we will need them later on.
+13. Now we have to reset the device manually approximately 1-2 minutes after closing the previous dialog by pressing the small button on the back of the device. 5 seconds -> Off , 2 seconds -> On
 
 ### 4. Device Registration
 Before a device can communicate via "The Things Network" we need to register it with an application.
