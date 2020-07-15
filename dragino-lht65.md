@@ -41,8 +41,7 @@ The LHT65 includes a built-in SHT20 temperature/humidity sensor and a jack to co
 3. From the top right `menu`, select `your name > Settings`. Then change the `default Handler` if the one currently selected is not where you’ll be deploying most of your devices.
 
 ### 2. Add an Application
-> To keep the payload decoder as simple as possible it is recommended to create an own application only for the dragino LHT65 sensors.<br>
-> You can add multiple sensor of the same type to the application.
+> To keep the payload decoder as simple as possible it is recommended to create an own application only for the dragino LHT65 sensors. You can add multiple sensor of the same type to the application.
 
 1. Log in and open the [Console > Application](https://console.thethingsnetwork.org/).
 2. In the console, click [(+) add application](https://console.thethingsnetwork.org/applications/add)
