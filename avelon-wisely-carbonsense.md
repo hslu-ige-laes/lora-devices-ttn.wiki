@@ -32,7 +32,7 @@
 > if you have not yet created an account make these [steps to create one](https://github.com/hslu-ige-laes/lora-devices-ttn/wiki#create-an-account).
 
 ### 2. Add an Application
-> To keep the payload decoder as simple as possible it is recommended to create an own application for the avelon sensors.
+> To keep the payload decoder as simple as possible it is recommended to create an own application only for the avelon sensors.
 
 1. Log in and open the [Console](https://console.thethingsnetwork.org/).
 2. In the console, click [add application](https://console.thethingsnetwork.org/applications/add)
