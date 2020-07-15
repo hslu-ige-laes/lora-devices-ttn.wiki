@@ -22,8 +22,8 @@ The Flash'O detects the impulses of flashin LED's from pulse meters: e.g. water,
 - Product Ref 50-70-071 (FLASH’O with sensor - mounted in factory with 0.5m cable)
 
 ## Tested with following meters
-- Landis & Gyr ZMD120AP (1'000 impulses per kWh)<br>
-<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o_04.png" width="250" align="right">Place the sensor over the LED (yellow colored)</img>
+- Landis & Gyr ZMD120AP (1'000 impulses per kWh)
+<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o_04.png" width="250">Place the sensor over the LED (yellow colored)</img>
 
 ## Device Configuration
 ### 1. Create an Account
