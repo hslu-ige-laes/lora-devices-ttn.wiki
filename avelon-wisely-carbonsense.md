@@ -38,7 +38,7 @@ To keep the payload decoder as simple as possible it is recommended to create an
    - For Application ID, choose a unique ID of lower case, alphanumeric characters and nonconsecutive - and _.
    - For Application Description, enter anything you like.
 
-<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_04.png" width="700" align="left"></img><br>
+<img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/avelon-wisely-carbonsense_04.png" width="700"></img><br>
 
 3. Click Add Application to finish.
 
