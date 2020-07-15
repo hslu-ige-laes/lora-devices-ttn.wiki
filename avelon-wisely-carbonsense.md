@@ -179,12 +179,12 @@ FE25F3010B57029325F2010B56027325F3010A56027C25F3010A5702A825F2010A56028625F2010A
   "temp": 26.63
 }
 ```
-> aqual (Air Quality)<br>
-> batSta (battery status)<br>
-> batVal (battery value)<br>
-> hum (Humidity)<br>
-> press (air pressure)<br>
-> temp (Temperature)<br>
+> aqual (Air Quality [ppm])<br>
+> batSta (battery status ["OK";"OK, external power supply";""Error, could not acquire the voltage")<br>
+> batVal (battery value [%])<br>
+> hum (Humidity [%rH])<br>
+> press (air pressure [hPa])<br>
+> temp (Temperature [°C])<br>
 
 5. Press `save payload functions`
 
