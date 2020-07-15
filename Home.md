@@ -11,5 +11,5 @@
 |[[nke-watteco-flash-o]]| indoor | LED Flash impulse counter | <img src="https://github.com/hslu-ige-laes/lora-devices-ttn/raw/master/wiki-files/nke-watteco-flash-o_01.png" width="50" align="center"></img>|
 
 ## Installation and Configuration of sensors
-- Choose a sensor in the overview above and click the link.
+- Choose a sensor in the overview above and click the Wiki-Page link.
 - The sensor page then includes specifications, data sheets and the step by step installation- and configuration procedure.
